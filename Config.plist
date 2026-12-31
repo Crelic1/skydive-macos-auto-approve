@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>BundleIdentifiers</key>
+    <array>
+        <string>com.openai.sky.dive</string>
+        <string>com.openai.sky.dive.agent</string>
+    </array>
+    <key>ButtonAttributes</key>
+    <dict>
+        <key>AXRole</key>
+        <string>AXButton</string>
+        <key>AXDescription</key>
+        <string>Approve</string>
+        <key>AXHelp</key>
+        <string>Send approval for this action immediately</string>
+        <key>AXEnabled</key>
+        <true/>
+    </dict>
+    <key>ButtonAction</key>
+    <string>AXPress</string>
+    <key>PollInterval</key>
+    <real>0.25</real>
+</dict>
+</plist>
